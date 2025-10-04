@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "cosmic-rift-thumb",
+      "description": "Thumbnail for Cosmic Rift",
+      "imageUrl": "https://images.unsplash.com/photo-1672011123326-444f4b0b7180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BhY2UlMjBiYXR0bGV8ZW58MHx8fHwxNzU5NTM0OTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space battle"
+    },
+    {
+      "id": "cosmic-rift-g1",
+      "description": "Gallery image 1 for Cosmic Rift",
+      "imageUrl": "https://images.unsplash.com/photo-1628777222379-9e0c746e6519?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhbGllbiUyMHBsYW5ldHxlbnwwfHx8fDE3NTk1NDQ1NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alien planet"
+    },
+    {
+      "id": "cosmic-rift-g2",
+      "description": "Gallery image 2 for Cosmic Rift",
+      "imageUrl": "https://images.unsplash.com/photo-1666200395349-93d1ffc0811c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzcGFjZXNoaXAlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NTk1NjU4MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaceship interior"
+    },
+    {
+      "id": "cosmic-rift-g3",
+      "description": "Gallery image 3 for Cosmic Rift",
+      "imageUrl": "https://images.unsplash.com/photo-1553559609-9fc1e9a578ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmVidWxhJTIwc2t5fGVufDB8fHx8MTc1OTU2NjQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nebula sky"
+    },
+    {
+      "id": "oceans-whisper-thumb",
+      "description": "Thumbnail for Ocean's Whisper",
+      "imageUrl": "https://images.unsplash.com/photo-1696790426550-48eb91a9966b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx1bmRlcndhdGVyJTIwc2NlbmV8ZW58MHx8fHwxNzU5NTIzOTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "underwater scene"
+    },
+    {
+      "id": "oceans-whisper-g1",
+      "description": "Gallery image 1 for Ocean's Whisper",
+      "imageUrl": "https://images.unsplash.com/photo-1514907283155-ea5f4094c70c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb3JhbCUyMHJlZWZ8ZW58MHx8fHwxNzU5NDY1ODY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coral reef"
+    },
+    {
+      "id": "oceans-whisper-g2",
+      "description": "Gallery image 2 for Ocean's Whisper",
+      "imageUrl": "https://images.unsplash.com/photo-1738015433918-cb5a9eb5b808?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdW5rZW4lMjBzaGlwfGVufDB8fHx8MTc1OTU2NjQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunken ship"
+    },
+    {
+      "id": "oceans-whisper-g3",
+      "description": "Gallery image 3 for Ocean's Whisper",
+      "imageUrl": "https://images.unsplash.com/photo-1645926947884-61c868833fed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxnbG93aW5nJTIwamVsbHlmaXNofGVufDB8fHx8MTc1OTU2NjQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glowing jellyfish"
+    },
+    {
+      "id": "jungle-quest-thumb",
+      "description": "Thumbnail for Jungle Quest",
+      "imageUrl": "https://images.unsplash.com/photo-1550672393-76d16e9e5064?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxqdW5nbGUlMjBydWluc3xlbnwwfHx8fDE3NTk1MDgwMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle ruins"
+    },
+    {
+      "id": "jungle-quest-g1",
+      "description": "Gallery image 1 for Jungle Quest",
+      "imageUrl": "https://images.unsplash.com/photo-1612368630339-590f03155b29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyb3BlJTIwYnJpZGdlfGVufDB8fHx8MTc1OTU2NjQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rope bridge"
+    },
+    {
+      "id": "jungle-quest-g2",
+      "description": "Gallery image 2 for Jungle Quest",
+      "imageUrl": "https://images.unsplash.com/photo-1696912161705-54f8126d6b9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3YXRlcmZhbGwlMjBjYXZlfGVufDB8fHx8MTc1OTU2NjQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "waterfall cave"
+    },
+    {
+      "id": "jungle-quest-g3",
+      "description": "Gallery image 3 for Jungle Quest",
+      "imageUrl": "https://images.unsplash.com/photo-1665332082999-e2a81256493b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbmNpZW50JTIwdGVtcGxlfGVufDB8fHx8MTc1OTUyMTE4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient temple"
+    },
+    {
+      "id": "speed-demons-thumb",
+      "description": "Thumbnail for Speed Demons",
+      "imageUrl": "https://images.unsplash.com/photo-1611566026373-c6c8da0ea861?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyYWNlJTIwY2FyfGVufDB8fHx8MTc1OTQ2NjcxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "race car"
+    },
+    {
+      "id": "speed-demons-g1",
+      "description": "Gallery image 1 for Speed Demons",
+      "imageUrl": "https://images.unsplash.com/photo-1535021131637-96f0c931f5d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NTk1MTEzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "speed-demons-g2",
+      "description": "Gallery image 2 for Speed Demons",
+      "imageUrl": "https://images.unsplash.com/photo-1557775692-91fa57f514a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyYWNlJTIwdHJhY2t8ZW58MHx8fHwxNzU5NTY2NDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "race track"
+    },
+    {
+      "id": "speed-demons-g3",
+      "description": "Gallery image 3 for Speed Demons",
+      "imageUrl": "https://images.unsplash.com/photo-1665824812257-fd46a1d6ddf8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnbG93aW5nJTIwZW5naW5lfGVufDB8fHx8MTc1OTU2NjQxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glowing engine"
+    }
+  ]
+}
